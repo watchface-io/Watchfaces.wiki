@@ -5,7 +5,7 @@
 
 
 ## What are the different status messages?
-* OWM wait: A new call to OWM is requested, wait 5 minutes or the amount that is set as OWM update time for something to get back.
+* OWM wait: A new call to OWM is requested, wait 5 minutes or the amount that is set as OWM update time for data to get back.
 * ERR: KEY: Invalid key, you need a key for One Call API 3.0. A regular key doesn't work.
 * ERR: V3KEY: A v3.0 key is needed for this field. The entered key is empty or for v1.
 * ERR: QUOTA: Day quota exceeded for the entered key (see quota)
@@ -17,7 +17,7 @@
 * ERR: 429: API Key quota exceeded
 * ERR: -104: No phone connection
 * ERR: -1000: Storage full
-* More error [codes can be found here](https://developer.garmin.com/connect-iq/api-docs/Toybox/Communications.html)
+* More errors [codes can be found here](https://developer.garmin.com/connect-iq/api-docs/Toybox/Communications.html)
 
 ## Why do I need to enter a key when I didn't need it before?
 Last update introduces some changes to how API keys are handled. Previously, my personal key was used by default, which was feasible due to the low cost. However, the API has transitioned to the one-call 3.0 model, resulting in significantly higher costs.  Therefore, using a dedicated key is now necessary.  Don't worry though! A free API key provides ample usage for regular weather updates throughout the day.
