@@ -1,7 +1,7 @@
 * [What are the different status messages?](#what-are-the-different-status-messages)
 * [Why do I need to enter a key when I didn't need it before?](#why-do-i-need-to-enter-a-key-when-i-didnt-need-it-before)
 * [How much requests does this app make per day? Do I go over my quota?](#how-much-requests-does-this-app-make-per-day-do-i-go-over-my-quota)
-* [How to get an API key for Open Weather Map?](#what-are-the-different-status-messages)
+* [How to get an API key for Open Weather Map?](#how-to-get-an-api-key-for-open-weather-map)
 
 
 ## What are the different status messages?
