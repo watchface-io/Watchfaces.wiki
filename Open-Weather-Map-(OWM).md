@@ -31,15 +31,19 @@ To use Open Weather Map (OWM), a ONE-CALL 3.0 API key is needed.
 To get your key, go to: 
 
 [https://openweathermap.org/api](https://openweathermap.org/api). 
+
 <img width="653" alt="" src="https://github.com/user-attachments/assets/52325f48-cb2e-4130-b5a5-5067cabb151c" />
 
 Create an account using the subscribe button, and when logged in. Click on "My API Keys".
+
 <img width="485" alt="" src="https://github.com/user-attachments/assets/36167e50-64a0-4fdc-b178-e5dfe92ddcea" />
 
 Generate a key, and then copy the key to your clipboard.
+
 <img width="309" alt="" src="https://github.com/user-attachments/assets/8ea287b8-f002-48ab-b3c1-a91764b32ed5" />
 
 Open the watch-face settings, and paste the key into the "Open Weather MAP API key (OWM Key)" field:
+
 <img width="670" alt="" src="https://github.com/user-attachments/assets/767feb1a-1ae8-43d4-b5ac-77adafd049aa" />
 
 
