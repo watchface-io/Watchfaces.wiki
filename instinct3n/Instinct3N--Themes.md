@@ -1,35 +1,35 @@
-** (Default) Azure Waves (Cyan Blue) ** 
-[[/i/f/instinct3n/1.jpg|Azure Waves]]
+* (Default) Azure Waves (Cyan Blue)
+[[/i/f/instinct3n/1.jpg|1]]
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+* Inferno (Red/Yellow)
+[[/i/f/instinct3n/2.jpg|2]]
 
-Inferno (Red/Yellow)
+* Orange/Yellow
+[[/i/f/instinct3n/3.jpg|3]]
 
+* Olive Gold
+[[/i/f/instinct3n/4.jpg|3]]
 
-Orange/Yellow
+* LCD
+[[/i/f/instinct3n/5.jpg|3]]
 
+* Blue Jay (Blue)
+[[/i/f/instinct3n/6.jpg|3]]
 
-Olive Gold
+* Vivid Vision (Yellow/Blue)
+[[/i/f/instinct3n/7.jpg|3]]
 
+* Happy Monday
+[[/i/f/instinct3n/8.jpg|3]]
 
-LCD
+* Rasta
+[[/i/f/instinct3n/9.jpg|3]]
 
+* Magenta Delight
+[[/i/f/instinct3n/10.jpg|3]]
 
-Blue Jay (Blue)
+* Monochrome
+[[/i/f/instinct3n/11.jpg|3]]
 
-
-Vivid Vision (Yellow/Blue)
-
-
-Happy Monday
-
-
-Rasta
-
-
-Magenta Delight
-
-
-Monochrome
-
-Lucent Green
+* Lucent Green
+[[/i/f/instinct3n/12.jpg|3]]
