@@ -8,7 +8,5 @@ Instinct3N Watchface
 * [Change Log](Instinct3N--Changelog)
 
 
-<picture>
-<img src="instinct3n/i/1.jpg" width="200">
-</picture>
 
+![[/instinct3n/i/1.jpg]]
