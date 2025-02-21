@@ -1,7 +1,7 @@
 (Default) Azure Waves (Cyan Blue)
 ------
 
-<img src="instinct3n/i/1.jpg" width="200">
+<a href="instinct3n/i/1.jpg"><img src="instinct3n/i/1.jpg" width="200"></a>
 
 ## Inferno (Red/Yellow)
 
