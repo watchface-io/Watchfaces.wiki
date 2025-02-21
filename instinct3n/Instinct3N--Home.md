@@ -9,5 +9,5 @@ Instinct3N Watchface
 
 
 <picture>
-<img src="i/1.jpg" style="width:200px">
+<img src="i/f/instinct3n/1.jpg" style="width:200px">
 </picture>
