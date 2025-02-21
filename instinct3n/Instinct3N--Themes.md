@@ -1,47 +1,48 @@
-* (Default) Azure Waves (Cyan Blue)
+(Default) Azure Waves (Cyan Blue)
+------
 
-[[/i/f/instinct3n/1.jpg|1]]
+![[/instinct3n/i/1.jpg]]
 
-* Inferno (Red/Yellow)
+## Inferno (Red/Yellow)
 
-[[/i/f/instinct3n/2.jpg|2]]
+![[/instinct3n/i/2.jpg]]
 
-* Orange/Yellow
+## Orange/Yellow
 
-[[/i/f/instinct3n/3.jpg|3]]
+![[/instinct3n/i/3.jpg]]
 
-* Olive Gold
+## Olive Gold
 
-[[/i/f/instinct3n/4.jpg|3]]
+![[/instinct3n/i/4.jpg]]
 
-* LCD
+## LCD
 
-[[/i/f/instinct3n/5.jpg|3]]
+![[/instinct3n/i/5.jpg]]
 
-* Blue Jay (Blue)
+## Blue Jay (Blue)
 
-[[/i/f/instinct3n/6.jpg|3]]
+![[/instinct3n/i/6.jpg]]
 
-* Vivid Vision (Yellow/Blue)
+## Vivid Vision (Yellow/Blue)
 
-[[/i/f/instinct3n/7.jpg|3]]
+![[/instinct3n/i/7.jpg]]
 
-* Happy Monday
+## Happy Monday
 
-[[/i/f/instinct3n/8.jpg|3]]
+![[/instinct3n/i/8.jpg]]
 
-* Rasta
+## Rasta
 
-[[/i/f/instinct3n/9.jpg|3]]
+![[/instinct3n/i/9.jpg]]
 
-* Magenta Delight
+## Magenta Delight
 
-[[/i/f/instinct3n/10.jpg|3]]
+![[/instinct3n/i/10.jpg]]
 
-* Monochrome
+## Monochrome
 
-[[/i/f/instinct3n/11.jpg|3]]
+![[/instinct3n/i/11.jpg]]
 
-* Lucent Green
+## Lucent Green
 
-[[/i/f/instinct3n/12.jpg|3]]
+![[/instinct3n/i/12.jpg]]
