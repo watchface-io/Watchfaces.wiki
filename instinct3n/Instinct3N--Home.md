@@ -8,4 +8,6 @@ Instinct3N Watchface
 * [Change Log](Instinct3N--Changelog)
 
 
-![](/i/f/instinct3n/1.jpg =200x200)
+![](/i/f/instinct3n/1.jpg=200x200)
+
+![](/i/f/instinct3n/1.jpg)
