@@ -8,4 +8,6 @@ Instinct3N Watchface
 * [Change Log](Instinct3N--Changelog)
 
 
-![](i/1.jpg =200x200)
+<picture>
+<img src="i/1.jpg" style="width:200px">
+</picture>
