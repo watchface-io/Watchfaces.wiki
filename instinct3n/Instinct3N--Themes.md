@@ -1,5 +1,5 @@
-| **(Default) Azure Waves (Cyan Blue)** | **Inferno (Red/Yellow)** | **Orange/Yellow** |
-|---|---|---|
+| **Azure Waves (Cyan Blue)** | **Inferno (Red/Yellow)** | **Orange/Yellow** |
+| :---: | :---: | :---: |
 | <a href="instinct3n/i/1.jpg" ><img src="instinct3n/i/1.jpg" width="200"></a> | <a href="instinct3n/i/2.jpg"><img src="instinct3n/i/2.jpg" width="200"></a> | <a href="instinct3n/i/3.jpg"><img src="instinct3n/i/3.jpg" width="200"></a> |
 | **Olive Gold** | **LCD** | **Blue Jay (Blue)** |
 | <a href="instinct3n/i/4.jpg"><img src="instinct3n/i/4.jpg" width="200"></a> | <a href="instinct3n/i/5.jpg"><img src="instinct3n/i/5.jpg" width="200"></a> | <a href="instinct3n/i/6.jpg"><img src="instinct3n/i/6.jpg" width="200"></a> |
